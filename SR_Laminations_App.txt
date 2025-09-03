@@ -1,0 +1,5 @@
+SR_Laminations_App/
+├── index.html
+├── style.css
+├── script.js
+└── logo.png   (your logo image)
